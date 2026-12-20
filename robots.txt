@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rob-coven.com/sitemap.xml

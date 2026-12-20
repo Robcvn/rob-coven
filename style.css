@@ -199,6 +199,31 @@ a:hover {
 
 
 
+#makers-allies {
+    scroll-margin-top: 64px;
+}
+
+#makers-allies p {
+    font: inherit;
+    line-height: 1.5;
+}
+
+.build-metrics > div {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid rgb(255,255,255,0.2);
+}
+
+.build-metrics dd {
+    order: -1;
+    min-width: 2ch;
+    font-size: clamp(1.75rem, 3vw, 3rem);
+    line-height: 1;
+    color: limegreen;
+}
+
 .project-img {
     width: 100%;
 }

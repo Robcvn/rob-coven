@@ -4,10 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Rob Coven | Front-End Developer</title>
-    <meta name="description" content="Rob Coven is a Front-end developer in Cleveland, OH who turns Figma designs into exact, client-editable sites on WordPress, Shopify and headless CMS. Open to contract, part-time and full-time work.">
-    <meta property="og:title" content="Rob Coven | Front-End Developer">
-    <meta property="og:description" content="Front-end developer who turns Figma designs into exact, client-editable sites on WordPress, Shopify and headless CMS. Open to contract, part-time and full-time work.">
+    <title>Rob Coven | WordPress &amp; React Developer in Cleveland, OH</title>
+    <meta name="description" content="Explore Rob Coven’s WordPress work for Makers &amp; Allies, React projects and headless Shopify demo. Available for contract, part-time and full-time work.">
+    <link rel="canonical" href="https://rob-coven.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Rob Coven | WordPress &amp; React Developer in Cleveland, OH">
+    <meta property="og:description" content="Explore Rob Coven’s WordPress work for Makers &amp; Allies, React projects and headless Shopify demo. Available for contract, part-time and full-time work.">
+    <meta property="og:url" content="https://rob-coven.com/">
     <link rel="stylesheet" href="./simple-grid.css">
     <link rel="stylesheet" href="./style.css">
     <link rel="icon" href="./favicon.ico" type="image/x-icon">
@@ -16,11 +19,11 @@
         <div class="container">
             <div class="nav row">
                 <div class="col-8 h-name">
-                    <a class="nav-items" href="./index.html">Robert E. Coven</a>
+                    <a class="nav-items" href="./">Robert E. Coven</a>
                 </div>
 
                 <div class="col-9-12 flex-nav">
-                    <div><a class="nav-links" href="index.html#work-section">Work</a></div>
+                    <div><a class="nav-links" href="#work-section">Work</a></div>
                     <div><a class="nav-links" href="about.html">About</a></div>
                     <div><a class="nav-links" href="mailto:Robcoven@gmail.com">Contact</a></div>
                     <div><a class="nav-links" href="play.html">Play</a></div>
@@ -36,7 +39,7 @@
             <div class="mobile-menu">
                 <div class="ham-display">
                     <div class="ham-links">
-                        <a class="nav-links mobile-hc" href="index.html#work-section">Work</a>
+                        <a class="nav-links mobile-hc" href="#work-section">Work</a>
                         <a class="nav-links mobile-hc" href="about.html">About</a>
                         <a class="nav-links mobile-hc" href="mailto:Robcoven@gmail.com">Contact</a>
                         <a class="nav-links mobile-hc" href="play.html">Play</a>
@@ -47,7 +50,7 @@
 
                 <div class="ham-footer">
                     <div class="container-left">
-                        <a class="mobile-label mobile-hc" href="index.html">R.E.C</a>
+                        <a class="mobile-label mobile-hc" href="./">R.E.C</a>
                     </div>
                     <div class="container-right">
                         <span class="mobile-label">Enquiries</span>
@@ -60,7 +63,7 @@
                     <span class="label-text">About</span>
                 </div>
                 <div class="col-10">
-                    <p class="about-text">Hi, I'm Rob Coven. Front-end developer in Cleveland, OH who turns Figma designs into exact, client-editable sites on WordPress, Shopify and headless CMS. Open to contract, part-time and full-time work.</p>
+                    <h1 class="about-text">I’m Rob Coven, a front-end developer in Cleveland, Ohio. I turn Figma designs into editable WordPress sites and responsive React interfaces. I’m available for contract, part-time and full-time work.</h1>
                     <a href="#work-section"><button class="rm-btn">See My Work</button></a>
                 </div>
             </div>
@@ -69,9 +72,50 @@
                     <hr class="divider" id="work-section">
                 </div>
             </div>
-            <div class="project row">
+            <article class="project row" id="makers-allies" aria-labelledby="agency-project">
                 <div class="col-2">
                     <span class="label-text">01</span>
+                </div>
+                <div class="col-5">
+                    <div class="row project-section">
+                        <div class="col-5 opac-5">Agency</div>
+                        <h2 class="col-7 p-name" id="agency-project">Makers &amp; Allies</h2>
+                    </div>
+                    <div class="row project-section">
+                        <div class="col-5 opac-5">Build</div>
+                        <div class="col-7 p-name">WordPress, PHP, ACF Flexible Content, SCSS, Figma</div>
+                    </div>
+                    <div class="row project-section">
+                        <div class="col-5 opac-5">Brief</div>
+                        <p class="col-7 p-name">I built an editable page from Figma inside the client’s WordPress theme. Six blocks also appeared on other pages, so I checked those layouts as I extended each block.</p>
+                    </div>
+                    <div class="row project-section">
+                        <div class="col-5 opac-5">Delivery</div>
+                        <p class="col-7 p-name">I demoed the first build in a week, worked through code review and tested on desktop, tablet and iPhone Safari. I handled the live deployment and wrote a guide for editors.</p>
+                    </div>
+                    <div class="row project-section">
+                        <div class="col-5 opac-5">Role</div>
+                        <div class="col-7 p-name">Contract Front-End Developer</div>
+                    </div>
+                </div>
+                <div class="col-1"></div>
+                <div class="col-3">
+                    <dl class="build-metrics">
+                        <div><dt>Responsive sections</dt><dd>38</dd></div>
+                        <div><dt>ACF field groups</dt><dd>14</dd></div>
+                        <div><dt>Shared blocks extended</dt><dd>6</dd></div>
+                        <div><dt>Merged pull requests</dt><dd>4</dd></div>
+                    </dl>
+                </div>
+            </article>
+            <div class="row">
+                <div class="col-12">
+                    <hr class="divider">
+                </div>
+            </div>
+            <div class="project row">
+                <div class="col-2">
+                    <span class="label-text">02</span>
                 </div>
                 <div class="col-5">
                     <div class="row project-section">
@@ -84,7 +128,7 @@
                     </div>
                     <div class="row project-section">
                         <div class="col-5 opac-5">Description</div>
-                        <div class="col-7 p-name">Built a full e-commerce site from a Figma design, matched on desktop and mobile: over 300 pages with a headless Shopify catalogue and bag, ring and earring builders, search, and editorial content editable in Sanity. Mock products.</div>
+                        <div class="col-7 p-name">Built a headless Shopify demo from Figma with about 300 statically generated pages, custom ring and earring builders, search, a shopping bag and editorial content managed in Sanity. Products, accounts and checkout are simulated.</div>
                     </div>
                     <div class="row project-section">
                         <div class="col-5 opac-5">Role</div>
@@ -107,7 +151,7 @@
             </div>
             <div class="project row">
                 <div class="col-2">
-                    <span class="label-text">02</span>
+                    <span class="label-text">03</span>
                 </div>
                 <div class="col-5">
                     <div class="row project-section">
@@ -120,7 +164,7 @@
                     </div>
                     <div class="row project-section">
                         <div class="col-5 opac-5">Description</div>
-                        <div class="col-7 p-name">Developed a responsive, multi-page website. Built from a Figma design with a component-based React + Vite architecture.</div>
+                        <div class="col-7 p-name">Rebuilt a multi-page Figma design in React and Vite as a practice project. Added client-side routing, responsive navigation, modals and carousels.</div>
                     </div>
                     <div class="row project-section">
                         <div class="col-5 opac-5">Role</div>
@@ -143,7 +187,7 @@
             </div>
             <div class="project row">
                 <div class="col-2">
-                    <span class="label-text">03</span>
+                    <span class="label-text">04</span>
                 </div>
                 <div class="col-5">
                     <div class="row project-section">
@@ -179,7 +223,7 @@
             </div>
             <div class="project row last-project">
                 <div class="col-2">
-                    <span class="label-text">04</span>
+                    <span class="label-text">05</span>
                 </div>
                 <div class="col-5">
                     <div class="row project-section">
@@ -215,12 +259,12 @@
             </div>
             <div class="row mobile-name">
                 <div class="col-12">
-                    <a class="label-text" href="index.html">R.E.C</a>
+                    <a class="label-text" href="./">R.E.C</a>
                 </div>
             </div>
             <div class="row footer-links">
                 <div class="col-6">
-                    <a class="label-text" href="index.html#work-section">Work</a>
+                    <a class="label-text" href="#work-section">Work</a>
                     <a class="label-text opac-5" href="about.html">About</a>  
                 </div>
                 <div class="col-6">
@@ -230,10 +274,10 @@
             </div>
             <div class="row footer">
                 <div class="col-4">
-                    <a class="label-text footer-name" href="index.html">R.E.C</a>
+                    <a class="label-text footer-name" href="./">R.E.C</a>
                 </div>
                 <div class="col-2">
-                    <a class="f-label" href="index.html#work-section">Work</a>
+                    <a class="f-label" href="#work-section">Work</a>
                     <a class="label-text opac-5" href="about.html">About</a>
                 </div>
                 <div class="col-2">
